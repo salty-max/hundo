@@ -342,6 +342,7 @@ route-agrabah-locks
 route-atlantica-clams
 route-atlantica-dolphin
 route-atlantica-swim
+route-atlantica-wellspring
 route-audit-save
 route-bastion-beast
 route-bastion-lock
@@ -489,13 +490,12 @@ search-agrabah-aladdins-house
 search-agrabah-alley
 search-agrabah-bazaar
 search-agrabah-cave-of-wonders-bottomless-hall
-search-agrabah-cave-of-wonders-bottomless-hall-again
 search-agrabah-cave-of-wonders-dark-chamber
+search-agrabah-cave-of-wonders-dark-chamber-statues
 search-agrabah-cave-of-wonders-entrance
 search-agrabah-cave-of-wonders-hall
 search-agrabah-cave-of-wonders-hidden-room
 search-agrabah-cave-of-wonders-relic-chamber
-search-agrabah-cave-of-wonders-silent-chamber
 search-agrabah-cave-of-wonders-treasure-room
 search-agrabah-main-street
 search-agrabah-main-street-again
