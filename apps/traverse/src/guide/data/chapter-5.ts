@@ -71,7 +71,7 @@ export default {
         ["search-deep-jungle-waterfall-cavern", ["search"], "Climb the Waterfall Cavern", "Climb the cave above the Cliff ledge by ledge, and up its vine walls. On the way: a Mythril Shard on the lowest ledge, a Mythril on a higher ledge across the waterfall, and an Orichalcum on the ledge by the vine-covered wall.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
         ["puppies-waterfall-cavern", ["puppy"], "Rescue three puppies in the Waterfall Cavern", "One jump up from the lowest ledge, below the vine wall: three puppies.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/", "quantity": 3}],
         ["route-jungle-waterfall", ["route"], "Seal the Keyhole in the Cavern of Hearts", "At the top of the Waterfall Cavern, the Cavern of Hearts holds the Keyhole: seal it.", {"reference": "https://www.khguides.com/kh/deep-jungle/"}],
-        ["equip-jungle-king", ["equipment", "keyblade"], "Earn the Jungle King", "Back in the Tent after the Keyhole, Tarzan gives you the Jungle King. You can use red Trinities from now on.", {"reference": "https://www.khwiki.com/Game:Deep_Jungle"}],
+        ["equip-jungle-king", ["equipment", "keyblade"], "Earn the Jungle King", "Back in the Tent after the Keyhole, Tarzan gives you the Jungle King. Red Trinity marks work from now on: with Donald and Goofy, use one and the three of you charge into whatever it faces.", {"reference": "https://www.khwiki.com/Game:Deep_Jungle"}],
       ],
     },
     {
