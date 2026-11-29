@@ -281,7 +281,7 @@ puppies-secret-waterway
 puppies-ship-hold-beam
 puppies-ship-hold-sailcloth
 puppies-tea-party-garden
-puppies-vines
+puppies-vines-2
 puppies-waterfall-cavern
 quest-pooh-bouncing
 quest-pooh-garden
@@ -357,7 +357,6 @@ route-clock-access
 route-clock-cycle
 route-clock-midnight
 route-clock-return
-route-cloud-after-cerberus
 route-cloud-preliminary
 route-coliseum-pass
 route-crevasse
@@ -438,7 +437,6 @@ route-library-books
 route-manor-crank
 route-manor-ruins
 route-mayor-memory
-route-merlin-door
 route-monstro-chambers
 route-neverland-cabins
 route-neverland-deck
@@ -520,14 +518,13 @@ search-camp-stove
 search-cid-gummi
 search-deep-jungle-cavern-of-hearts
 search-deep-jungle-cliff
-search-deep-jungle-climbing-trees
 search-deep-jungle-hippos-lagoon
 search-deep-jungle-hippos-lagoon-again
 search-deep-jungle-tent
 search-deep-jungle-tree-house
 search-deep-jungle-tree-house-again
 search-deep-jungle-tunnel
-search-deep-jungle-vines-2
+search-deep-jungle-vines
 search-deep-jungle-waterfall-cavern
 search-end-of-the-world-final-dimension
 search-end-of-the-world-final-rest
