@@ -71,6 +71,14 @@ Made with the guide's research draft and kept by the user's choice (25 Nov 2026)
 
 Dragon Quest I HD-2D guide. A classic friendly blue Slime from Dragon Quest with a rounded teardrop silhouette and little pointed peak, a wide bright pink-red smile with two white oval eyes and dark pupils, smoothly rounded translucent blue body with light azure painted highlights. Deep royal navy tile, quieter muted indigo circular field, a little soft cool reflected light under the slime. Pose front-facing, strongly iconic, broad baseline, no ground scene, other monsters, accessories, sparkles, pixels, or title text. Keep the face simple and immediately readable.
 
+## Traverse Town
+
+[Master](../apps/traverse/scripts/icon-master.webp) · [Home-screen icon](../apps/traverse/public/icons/icon-512.png)
+
+Made with the guide's research draft, then recoloured by the user's choice (29 Nov 2026): the disk from royal blue to sea teal, and the square around it to the guide's dark `--surface` (`#0d2630`), by shifting the hue of the blue pixels only, so the key's silver and gold are as painted. The draft's prompt; its notes put the painting in the house's 832px disk on the 1024px master afterwards:
+
+Square painted fantasy adventure app icon: a single large silver ornamental key with a broad simple golden handle, lying diagonally on a rich royal-blue background. Small embossed golden crown ornament on the handle. Clean chunky silhouette, subtle bright metal highlights, pale-cyan accent light. Central key fills 68 percent of the square, generous quiet margins. No people, no letters, words, logos, circular frame, borders or watermark.
+
 ## Tab drawings
 
 A painting shrunk to 16px loses its subject, so each guide also has a hand-drawn tab icon, `scripts/favicon.svg`: a 32-unit tile with 7-unit corners in the guide's light `--primary`, with a flat version of the painting's subject.
@@ -83,3 +91,4 @@ A painting shrunk to 16px loses its subject, so each guide also has a hand-drawn
 - **Basement**: an ivory D6 with dark pips on the brick-red tile.
 - **Tenebrous**: an ivory mace on a brass handle, on the plum tile.
 - **Alefgard**: the Slime in azure with white eyes and a pink smile, on the cobalt tile.
+- **Traverse Town**: a gold key with a ring bow and a small white crown, on the teal tile.

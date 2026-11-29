@@ -80,6 +80,7 @@ The guide's README says the banners are original AI-generated illustrations, as 
 | Pharloom | Hand-painted 2D environment, inked edges, layered silhouette depth, saturated regional palette, subtle texture; empty places, no characters. Bold dark ink outlines, with near-black foreground silhouettes framing the bottom and the edges; the rest mid-dark and readable, never near-black, never soft or misty. |
 | Basement | Hand-drawn horror-comedy environment: chunky, slightly irregular black ink outlines, simplified rounded shapes, muted gouache fills on worn paper, restrained dimensional shading; empty places, no characters. |
 | Tenebrous | Hand-inked gothic storybook painting: crisp silhouette edges, tactile gouache shading, subtle paper grain, layered 2D environmental depth and restrained Victorian machinery; charming but unsettling, readable midtones; empty places, no characters. |
+| Traverse Town | Cohesive hand-painted early-2000s fantasy JRPG background art, crisp storybook silhouettes, lightly textured painted surfaces, warm and cool colour contrast, inviting readable midtones; empty places, no characters or bosses. Not photorealistic, not pixel art. (The research draft's shared prompt, `assets/artwork-prompts.json` in `~/code/kingdom-hearts-final-mix-guide`, which also holds each chapter's scene.) |
 | Koholint, Red Dead | not recorded when their banners were made |
 
 ## Basement scenes
