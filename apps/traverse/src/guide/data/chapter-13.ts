@@ -1,0 +1,102 @@
+import type { RawChapter } from "@hundo/core/types";
+
+export default {
+  id: 13,
+  title: "Hollow Bastion’s library and emblems",
+  region: "Hollow Bastion",
+  teaser: "A new world",
+  intro: "Enter the castle with Beast, restore the library shelves and collect the four emblems. Finish early-world errands before the Grand Hall’s story change.",
+  sources: [["KHGuides — Bastion", "https://www.khguides.com/kh/hollow-bastion/"], ["KHGuides — Magic", "https://www.khguides.com/kh/combat/magic/"], ["KHGuides — Abilities", "https://www.khguides.com/kh/combat/abilities/"], ["KHGuides — Weapons", "https://www.khguides.com/kh/inventory/weapons/"], ["KHGuides — Accessories", "https://www.khguides.com/kh/inventory/accessories/"], ["KHGuides — Treasures", "https://www.khguides.com/kh/collectibles/treasures/"], ["KHGuides — Pink", "https://www.khguides.com/kh/combat/enemies/pink-agaricus/"], ["KHGuides — Neverland", "https://www.khguides.com/kh/neverland/"], ["KH Wiki — Trinity", "https://www.khwiki.com/Trinity"], ["KHGuides — Gamer Bastion", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/hollow-bastion/bottom-to-top-i-stop"]],
+  groups: [
+    {
+      title: "The falls and Waterway",
+      location: "Hollow Bastion",
+      sources: [["KHGuides — Bastion", "https://www.khguides.com/kh/hollow-bastion/"], ["KHGuides — Magic", "https://www.khguides.com/kh/combat/magic/"], ["KHGuides — Abilities", "https://www.khguides.com/kh/combat/abilities/"], ["KHGuides — Weapons", "https://www.khguides.com/kh/inventory/weapons/"], ["KHGuides — Accessories", "https://www.khguides.com/kh/inventory/accessories/"], ["KHGuides — Treasures", "https://www.khguides.com/kh/collectibles/treasures/"], ["KHGuides — Pink", "https://www.khguides.com/kh/combat/enemies/pink-agaricus/"], ["KHGuides — Neverland", "https://www.khguides.com/kh/neverland/"], ["Kh Wiki — Trinity", "https://www.khwiki.com/Trinity"], ["KHGuides — Gamer Bastion", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/hollow-bastion/bottom-to-top-i-stop"]],
+      rows: [
+        ["route-bastion-beast", ["route"], "Climb Rising Falls and follow Beast to the Waterway", "Use the floating platforms to ascend until the party changes. With the temporary wooden weapon, rely on Beast and magic for enemies. At Castle Gates, use the descending node and enter the bubble route into the Waterway. Ask Beast to break marked walls with Call.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["route-bastion-switches", ["route"], "Use the Waterway switches to open the castle", "Save in the Waterway and use the higher bubble to reach the switch rooms. Activate the accessible controls until the raised platform leads to the large castle-door mechanism. Open the doors, return through the bubbles and enter the Entrance Hall.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["boss-riku-hall", ["boss"], "Defeat Riku in the Entrance Hall", "Move around his sword strings and punish the downward swing or high-jump landing. Do not stand in place trading blows after he recovers. The victory restores the trio’s route and unlocks White Trinity.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+      ],
+    },
+    {
+      title: "The library and four emblems",
+      location: "Hollow Bastion",
+      sources: [["KHGuides — Bastion", "https://www.khguides.com/kh/hollow-bastion/"], ["KHGuides — Magic", "https://www.khguides.com/kh/combat/magic/"], ["KHGuides — Abilities", "https://www.khguides.com/kh/combat/abilities/"], ["KHGuides — Weapons", "https://www.khguides.com/kh/inventory/weapons/"], ["KHGuides — Accessories", "https://www.khguides.com/kh/inventory/accessories/"], ["KHGuides — Treasures", "https://www.khguides.com/kh/collectibles/treasures/"], ["KHGuides — Pink", "https://www.khguides.com/kh/combat/enemies/pink-agaricus/"], ["KHGuides — Neverland", "https://www.khguides.com/kh/neverland/"], ["Kh Wiki — Trinity", "https://www.khwiki.com/Trinity"], ["KHGuides — Gamer Bastion", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/hollow-bastion/bottom-to-top-i-stop"]],
+      rows: [
+        ["route-library-books", ["route"], "Return the library’s misplaced books", "Start with Khama 8 to rotate its shelf. Upstairs collect Mava 6 and Theon 6; use Green Trinity for Azal 3. Put Azal downstairs, remove Salegg 6 from Mava’s shelf, then return both to their matching sets. Take Nahara 5 from the central downstairs shelf and put it in the third upstairs wall shelf. Take Mava 3 from the opened shelf and return it to the remaining downstairs corner gap. Collect Hafet 4 from the small desk revealed there and place it in the recessed upstairs shelf. Put Theon 6 back upstairs last and press the revealed button for the Entrance Hall balcony.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["route-emblem-pots", ["route"], "Break the pots to reveal the fountain emblem", "On the Entrance Hall balcony, break the pots beside the statue near the Library doors. Collect the piece released into the fountain below, then return to the balcony.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["route-emblem-fire", ["route"], "Light the candles for the central emblem", "Use Fire on the balcony’s wall candles. With the full set lit, the central flame goes out and exposes another piece. Refill magic at the Library save point if needed.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["trinity-red-entrance-hall-statue", ["trinity", "red"], "Red Trinity at the Entrance Hall statue", "With Donald and Goofy active, charge at the marked statue on the balcony’s inner edge. Collect its emblem piece.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["route-emblem-push", ["route"], "Push the other statue for the final emblem chest", "Move the wall statue opposite the Library entrance and collect the chest that appears below. Use Thunder on the lightning-marked obelisk to activate the central moving platforms. Insert all four emblems in the rear door and save before ascending the castle.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+      ],
+    },
+    {
+      title: "The Chapel and Grand Hall",
+      location: "Hollow Bastion",
+      sources: [["KHGuides — Bastion", "https://www.khguides.com/kh/hollow-bastion/"], ["KHGuides — Magic", "https://www.khguides.com/kh/combat/magic/"], ["KHGuides — Abilities", "https://www.khguides.com/kh/combat/abilities/"], ["KHGuides — Weapons", "https://www.khguides.com/kh/inventory/weapons/"], ["KHGuides — Accessories", "https://www.khguides.com/kh/inventory/accessories/"], ["KHGuides — Treasures", "https://www.khguides.com/kh/collectibles/treasures/"], ["KHGuides — Pink", "https://www.khguides.com/kh/combat/enemies/pink-agaricus/"], ["KHGuides — Neverland", "https://www.khguides.com/kh/neverland/"], ["Kh Wiki — Trinity", "https://www.khwiki.com/Trinity"], ["KHGuides — Gamer Bastion", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/hollow-bastion/bottom-to-top-i-stop"]],
+      rows: [
+        ["route-castle-ascent", ["route"], "Follow Lift Stop and Great Crest to the Chapel", "Enter Lift Stop through the completed emblem door. Pass the lift crystals and take the Castle Gates exit on this walkway. Clear the Wyverns, activate the moving-platform switch for the outdoor treasures, then use the blue lift crystal to ascend toward Great Crest. Climb the steps after the blue lift and activate the red crystal to board the crossing platform. The crossing stops for a Heartless battle; clear it and examine the new central crystal to resume the crossing. At the far landing, use the blue Trinity and treasure, then go down the steps into Lift Stop.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/hollow-bastion/bottom-to-top-i-stop"}],
+        ["route-high-tower-crystals", ["route"], "Raise the High Tower blocks and continue to the Chapel", "Ride the next Lift Stop crystal upward and return to Great Crest; collect the Orichalcum on the left and use the next blue crystal to climb higher. At High Tower, use the red crystal and the Lift Stop corridor to reach the other side. Raise the great blocks with their crystals, climb the steps and activate the upper crystal that redirects the Library lift for Ramuh Belt. Descend the steps and use the further Lift Stop corridor to reach the Chapel. Use Gravity to lower floating treasure platforms on each visit.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/hollow-bastion/bottom-to-top-i-stop"}],
+        ["boss-maleficent", ["boss"], "Bring Maleficent’s platform down and defeat her", "Target the platform and use Gravity to lower it, then attack Maleficent during the opening. Move away from the projected meteor route and tracking lightning before casting or healing. Donald learns Cheer after the victory. Save after the fight and take the new dark doorway for the next encounter.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["boss-dragon", ["boss"], "Defeat Dragon Maleficent and take Fireglow", "Keep away from the broad flame and claw sweeps and attack the head between them. Tinker Bell can provide continuing recovery while the party remains active. Use the arena’s outer space to escape the larger fire patterns, then collect Fireglow after victory.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["route-bastion-lock", ["route"], "Check early collection windows before the Grand Hall fight", "The next story victory strengthens and changes world enemy encounters. Finish the earlier Rabbit Hole reward, optional treehouse-layout preparation and any early farming you prefer before continuing. It does not make Final Mix’s manor red mark disappear, and it does not permanently remove the twelve Clock Tower rewards.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["boss-riku-grand", ["boss"], "Win the solo Grand Hall duel", "Save in the Chapel and enter the Grand Hall through the new passage. This fight has no party or summons. Guard or evade the sword chain, attack after a clear recovery and retreat when the long dark rush sequence begins. Heal during a safe pause rather than while he is already closing the gap.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+        ["route-heartless-exit", ["route"], "Return to the Entrance Hall after the story scene", "Once control resumes, descend the castle toward the Entrance Hall. Drops from the outer platforms can shorten the descent; if you land at Base Level, use the device to ride back up. Approach your friends in the Entrance Hall to leave for Traverse Town.", {"reference": "https://www.khguides.com/kh/hollow-bastion/"}],
+      ],
+    },
+    {
+      title: "Treasure along the way",
+      location: "Hollow Bastion",
+      rows: [
+        ["search-hollow-bastion-rising-falls", ["search"], "Search Rising Falls", "Life-G: Drop to Rising Falls’ lowest floor and look behind the stone spikes. Meteor-G: Enter the third bubble down from the top to reach the underwater chest. Megalixir: Reach the floating chest platform roughly three quarters of the way up.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["puppies-rising-falls", ["puppy"], "Rescue three puppies in Rising Falls", "At Rising Falls, climb the initial platforms and open the floating puppy chest on the lower part of the ascent, roughly one quarter of the climb from the bottom.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/", "quantity": 3}],
+        ["equip-blizzara-ring", ["equipment", "accessory"], "Find Blizzara Ring in Rising Falls", "Inspect the floating chest platform roughly halfway up the falls.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-base-level", ["search"], "Search Base Level", "Mythril: Take the higher Base Level bubble and move the block to reach the little rear platform. Thundara-G: Use the movable block to reach the platform beside the blue control crystal. Paper-G ⯇: Glide to the platform beside the node leading toward Castle Gates.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-waterway", ["search"], "Search Waterway", "Thundaga-G: Ask Beast to break the Waterway wall along the Base Level route. Dark Matter: Blizzard the corridor bubble and use the frozen bubble as a step to the high chest.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["equip-fira-ring", ["equipment", "accessory"], "Find Fira Ring in Waterway", "Take the lower Base Level bubble; inspect behind the Waterway save point.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-dungeon", ["search"], "Search Dungeon", "Thundaga-G: Reach the Dungeon with Beast’s wall-breaking route from Waterway. Open the Thundaga-G chest among the room’s two treasures; collect Ultima-G from the other chest before leaving. Ultima-G: Use Beast to open the Dungeon route from Waterway, then open its Ultima-G chest as well as the companion Thundaga-G chest. Both are in this small chamber.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-entrance-hall", ["search"], "Search Entrance Hall", "AP Up: Climb the column right of the emblem door and jump across to the left column.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-library", ["search"], "Search Library", "Mega-Potion: Rotate the Library’s second-floor pillar beside the uncovered red button. AP Up: From above the opposite bookcase, rotate the pillar’s upper section. Elixir: Rotate the lower section of the pillar beside that bookcase. Mythril: Turn the second-floor pillar between the two shelves until its chest faces you. Ultima-G: Climb onto the Library bookcase nearest the lower Entrance Hall exit.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-lift-stop", ["search"], "Search Lift Stop", "Osmose-G ⯈: Activate the Library-side Lift Stop node, then Gravity the floating chest platform. Mythril: Reach Lift Stop through the Waterway and inspect the corner node. Orichalcum: Enter the Lift Stop section from Waterway and ride its lift to the higher floor. Cast Gravity on the floating chest platform and open the Orichalcum chest.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["puppies-lift-stop", ["puppy"], "Rescue three puppies in Lift Stop", "Enter Lift Stop from the Library and Gravity the platform overhead.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/", "quantity": 3}],
+        ["equip-royal-crown", ["equipment", "accessory"], "Find Royal Crown in Lift Stop", "Take the passage behind High Tower’s emblem blocks and lower the floating platform with Gravity.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["equip-ramuh-belt", ["equipment", "accessory"], "Find Ramuh Belt in Lift Stop", "Change High Tower’s switch, return through the Library-side Lift Stop route and Gravity the hanging chest.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-castle-gates", ["search"], "Search Castle Gates", "Orichalcum: Activate the moving platforms, then Glide onto the isolated column in front of the castle. Haste2-G: Use the same moving-platform route to reach the high shelf beside the metal gates.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["puppies-castle-gates", ["puppy"], "Rescue three puppies in Castle Gates", "Glide into Castle Gates’ far corner and Gravity the suspended puppy chest.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/", "quantity": 3}],
+        ["search-hollow-bastion-great-crest", ["search"], "Search Great Crest", "Thundaga-G: After riding the large round lift across the castle front, inspect the wall-side chest. Orichalcum: From Lift Stop’s Great Crest exit, immediately look left beside the rubble.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["search-hollow-bastion-high-tower", ["search"], "Search High Tower", "Osmose-G ⯇: Approach through Lift Stop to reach High Tower’s left platform, then lower it with Gravity. Megalixir: Move the emblem-marked blocks with their control nodes to reach the high shelf.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["equip-thundara-ring", ["equipment", "accessory"], "Find Thundara Ring in High Tower", "Gravity the floating platform on High Tower’s right, beside the Lift Stop doorway.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+      ],
+    },
+    {
+      title: "Trinity marks — Hollow Bastion",
+      location: "Hollow Bastion",
+      compact: true,
+      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
+      rows: [
+        ["trinity-blue-dungeon", ["trinity", "blue"], "Blue Trinity in the Dungeon", "Reach the Dungeon through the Waterway and use the floor mark near the Lift Stop platform.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["trinity-blue-great-crest", ["trinity", "blue"], "Blue Trinity at the Great Crest", "Ride Hollow Bastion’s large circular lift across Great Crest and search the broad landing for the blue mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["trinity-green-library", ["trinity", "green"], "Green Trinity in the Library", "In Hollow Bastion’s Library, activate the upstairs mark by the shelf near the table to retrieve Azal 3.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+      ],
+    },
+    {
+      title: "Ansem’s Reports",
+      location: "Hollow Bastion",
+      compact: true,
+      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/ansem-reports/"]],
+      rows: [
+        ["report-05", ["report"], "Collect Ansem’s Report 5", "Defeat Maleficent and check the report section in Jiminy’s Journal after the reward scene.", {"reference": "https://www.khguides.com/kh/collectibles/ansem-reports/"}],
+      ],
+    },
+    {
+      title: "Event ability grants",
+      location: "Hollow Bastion",
+      compact: true,
+      sources: [["Source for this collection", "https://www.khguides.com/kh/combat/abilities/"]],
+      rows: [
+        ["ability-ragnarok", ["ability"], "Learn Ragnarok", "Win the solo Grand Hall duel against Ansem-Riku.", {"reference": "https://www.khguides.com/kh/combat/abilities/"}],
+        ["ability-donald-cheer", ["ability"], "Learn Cheer for Donald", "Defeat Maleficent in Hollow Bastion’s Chapel and check Donald’s learned abilities.", {"reference": "https://www.khguides.com/kh/combat/abilities/"}],
+      ],
+    },
+  ],
+} satisfies RawChapter;
