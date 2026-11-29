@@ -23,7 +23,6 @@ export const questlines: Questlines = {
       "id": "merlin-and-the-fairy-godmother",
       "name": "Merlin and the Fairy Godmother",
       "steps": [
-        "route-merlin-door",
         "route-old-book",
         "summon-simba",
         "summon-mushu"
@@ -44,7 +43,22 @@ export const questlines: Questlines = {
       "name": "Coliseum tournaments",
       "steps": [
         "route-phil-training",
-        "route-cloud-after-cerberus"
+        "route-coliseum-pass",
+        "route-cloud-preliminary",
+        "boss-cerberus-first",
+        "ability-sonic-blade",
+        "cup-phil-team",
+        "cup-pegasus-team",
+        "cup-hercules-team",
+        "cup-phil-solo",
+        "cup-phil-timed",
+        "cup-pegasus-solo",
+        "cup-pegasus-timed",
+        "cup-hercules-solo",
+        "cup-hercules-timed",
+        "cup-hades-team",
+        "cup-hades-solo",
+        "cup-hades-timed"
       ]
     },
     {
