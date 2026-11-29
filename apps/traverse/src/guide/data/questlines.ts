@@ -72,7 +72,7 @@ export const questlines: Questlines = {
     },
     {
       "id": "pinocchio-and-geppetto",
-      "name": "Pinocchio and Geppetto",
+      "name": "Pinocchio",
       "steps": [
         "route-pinocchio-shop",
         "route-geppetto-monstro",
