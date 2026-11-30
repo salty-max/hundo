@@ -2,209 +2,115 @@ import type { RawChapter } from "@hundo/core/types";
 
 export default {
   id: 16,
-  title: "The world collection return",
-  region: "All worlds",
+  title: "White Trinities, the last puppies and the final door",
+  region: "Earlier worlds · Traverse Town · End of the World",
   teaser: "Return visits",
-  intro: "Use the complete movement and Trinity set to finish exploration. Work by world, then return the puppies and collect the remaining timed rewards.",
-  sources: [["KHGuides — Trinities", "https://www.khguides.com/kh/collectibles/trinities/"], ["KHGuides — Magic", "https://www.khguides.com/kh/combat/magic/"], ["KHGuides — Abilities", "https://www.khguides.com/kh/combat/abilities/"], ["KHGuides — Weapons", "https://www.khguides.com/kh/inventory/weapons/"], ["KHGuides — Accessories", "https://www.khguides.com/kh/inventory/accessories/"], ["KHGuides — Treasures", "https://www.khguides.com/kh/collectibles/treasures/"], ["KHGuides — Puppies", "https://www.khguides.com/kh/collectibles/puppies/"], ["KH Wiki — Trinity", "https://www.khwiki.com/Trinity"], ["KHGuides — Neverland", "https://www.khguides.com/kh/neverland/"], ["KH Wiki — Monstro", "https://www.khwiki.com/Monstro"], ["The secret movies, and the deep dive taking the first one’s place (KH Wiki)", "https://www.khwiki.com/Another_side,_Another_story..."]],
+  intro: "From the save before the final door, take Donald and Goofy round eight worlds for the white Trinities and what they open, bring the last puppies home to Traverse Town, then go through the final door for the ending and the first secret movie.",
+  sources: [
+    ["The white Trinity sweep, world by world (Gamer Guides)", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/world-revisit-part-3"],
+    ["The 99-puppy gift (Gamer Guides)", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/re-hollow-bastion"],
+    ["Going back before the final door, and the final battles (Gamer Guides)", "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/end-of-the-world"],
+    ["Every white Trinity’s spot and reward, and the party it needs (KHGuides)", "https://www.khguides.com/kh/collectibles/trinities/"],
+    ["Every white Trinity, original and Final Mix (KH Wiki)", "https://www.khwiki.com/Trinity"],
+    ["The Rabbit Hole’s chests and what the white Trinities open (KHGuides)", "https://www.khguides.com/kh/collectibles/treasures/"],
+    ["Pongo and Perdita’s gifts and the white Trinities’ puppies (KHGuides)", "https://www.khguides.com/kh/collectibles/puppies/"],
+    ["Lady Luck and Violetta (KHGuides)", "https://www.khguides.com/kh/inventory/weapons/"],
+    ["The Rabbit Hole’s rewards and the painting’s alcove (KH Wiki)", "https://www.khwiki.com/Game:Wonderland"],
+    ["Monstro by Warp Drive, and Chamber 6’s steps (KH Wiki)", "https://www.khwiki.com/Monstro"],
+    ["Chamber 6’s white Trinity (KH Wiki)", "https://www.khwiki.com/Game:Monstro"],
+    ["The first secret movie’s conditions (KHGuides)", "https://www.khguides.com/kh/side-quests/secret-ending/"],
+    ["The secret movies’ conditions (KH Wiki)", "https://www.khwiki.com/Another_side,_Another_story..."],
+    ["The final battles (KHGuides)", "https://www.khguides.com/kh/end-of-the-world/"],
+  ],
   groups: [
     {
-      title: "A practical collection circuit",
-      sources: [["KHGuides — Trinities", "https://www.khguides.com/kh/collectibles/trinities/"], ["KHGuides — Magic", "https://www.khguides.com/kh/combat/magic/"], ["KHGuides — Abilities", "https://www.khguides.com/kh/combat/abilities/"], ["KHGuides — Weapons", "https://www.khguides.com/kh/inventory/weapons/"], ["KHGuides — Accessories", "https://www.khguides.com/kh/inventory/accessories/"], ["KHGuides — Treasures", "https://www.khguides.com/kh/collectibles/treasures/"], ["KHGuides — Puppies", "https://www.khguides.com/kh/collectibles/puppies/"], ["Kh Wiki — Trinity", "https://www.khwiki.com/Trinity"], ["KHGuides — Neverland", "https://www.khguides.com/kh/neverland/"], ["Kh Wiki — Monstro", "https://www.khwiki.com/Monstro"]],
-      rows: [
-        ["route-sweep-party", ["route"], "Equip High Jump and Superglide and restore the original trio", "Check the shared-abilities menu and put Donald and Goofy in the active party before approaching Trinity marks. Work through Traverse Town, Wonderland, Olympus, Deep Jungle, Agrabah, Monstro, Atlantica, Halloween Town, Neverland and Hollow Bastion. Each outstanding pickup remains attached to its own world and landmark below.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-        ["route-sweep-wonderland", ["route"], "Return for the Rabbit Hole’s final reward and the forest’s white mark", "After Hollow Bastion’s Keyhole is sealed, clear the Rabbit Hole waves for the Megalixir version. Use the giant-size forest boulder puzzle and high passages for the hidden areas. The White Trinity in Lotus Forest gives Lady Luck; do not use the original PS2 puppy placements for this Final Mix visit.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-        ["route-sweep-monstro", ["route"], "Revisit Monstro’s chambers from the Mouth", "Use Warp Drive to Monstro; Final Mix guarantees its appearance by this travel method. Use High Jump and the new glide range to clear high debris and chamber ledges. The puppy ledger distinguishes Chamber 6 from the original game’s placements. Leave through the world exit after the chamber ledger is clear.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-        ["route-sweep-halloween", ["route"], "Search Manor Ruins and activate the relocated red mark", "Final Mix retains the manor’s Red Trinity under the entrance arch after the building is destroyed. Search the ruins for the manor treasures and nearby puppy chest. Do not mark the Trinity permanently lost because an original-game guide places it inside the former building.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-        ["route-dalmatian-house", ["route"], "Return all recovered puppies to Pongo and Perdita", "Visit the Dalmatian House in Traverse Town after each reward threshold, especially after the full 99 are home. Exhaust the gift scenes. The final return gives the last Aero upgrade and the Gummi collection reward; the earlier 51-puppy reward supplies the fifth Torn Page.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-        ["route-clock-return", ["route"], "Finish any unclaimed Clock Tower hours after the optional encounter", "If the tower is blocked, leave its remaining hour rewards until Phantom is defeated in chapter 17. Its twelve doors cycle with total play time; they are not twelve consecutive real-time appointments. Check the illuminated door for the current hour and collect each unclaimed reward when its hour returns.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Traverse Town’s treasure",
-      location: "Traverse Town",
-      rows: [
-        ["search-traverse-town-secret-waterway", ["search"], "Search Secret Waterway", "Orichalcum: Use Trinity Detect opposite the underground mural, then collect the revealed treasure.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
-      ],
-    },
-    {
-      title: "Wonderland’s treasure",
+      title: "Wonderland",
       location: "Wonderland",
       rows: [
-        ["search-wonderland-rabbit-hole-again", ["search"], "Search Rabbit Hole", "Megalixir: After sealing Hollow Bastion’s Keyhole, return to the Rabbit Hole and clear its three enemy waves for the final Megalixir chest.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
-        ["equip-lady-luck", ["equipment", "keyblade"], "Find Lady Luck in Lotus Forest", "Reach the same hidden forest alcove through the Bizarre Room painting, then use its white mark.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["route-white-trinity-party", ["route"], "Set out with Donald and Goofy", "Load the save you kept at Final Rest, leave from its save point and fly to Wonderland. Every white mark in this chapter needs Donald and Goofy in your party: if a friend from one of the worlds has taken a place, put them both back in it.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["search-wonderland-rabbit-hole-again", ["search"], "Clear the Rabbit Hole for a Megalixir", "In the Rabbit Hole, beat the three waves of Heartless near the save point once more: the chest that appears now holds a Megalixir.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["route-wonderland-painting", ["route"], "Go back through the Bizarre Room’s painting", "In the Lotus Forest, take the exit near the branch with acorns into the Bizarre Room, on its side, and go through the painting on its wall into the closed-off part of the forest, where you found three puppies.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/world-revisit-part-3"}],
+        ["trinity-white-lotus-forest", ["trinity", "white"], "White Trinity in the forest’s closed-off part", "In the middle of that closed-off part of the forest, a white mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["equip-lady-luck", ["equipment", "keyblade"], "Find Lady Luck in the closed-off part of the forest", "The chest the white mark brings holds Lady Luck, a Keyblade.", {"reference": "https://www.khguides.com/kh/inventory/weapons/"}],
       ],
     },
     {
-      title: "Olympus Coliseum’s treasure",
+      title: "Olympus Coliseum",
       location: "Olympus Coliseum",
       rows: [
-        ["equip-violetta", ["equipment", "staff"], "Find Violetta in Gates", "Activate the courtyard’s white mark with Donald and Goofy.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["trinity-white-coliseum-courtyard", ["trinity", "white"], "White Trinity in the middle of the Gates", "At the Gates, a white mark on the ground in the very middle.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["equip-violetta", ["equipment", "staff"], "Find Violetta at the Gates", "The chest it brings holds Violetta, a staff for Donald.", {"reference": "https://www.khguides.com/kh/inventory/weapons/"}],
       ],
     },
     {
-      title: "Deep Jungle’s treasure",
+      title: "Deep Jungle",
       location: "Deep Jungle",
       rows: [
-        ["search-deep-jungle-cavern-of-hearts", ["search"], "Search Cavern of Hearts", "Orichalcum: Return to Cavern of Hearts, the room beyond Waterfall Cavern where Deep Jungle’s Keyhole was sealed. Activate the central White Trinity and collect Orichalcum.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["trinity-white-cavern-of-hearts", ["trinity", "white"], "White Trinity in the Cavern of Hearts", "In the Cavern of Hearts, where you sealed Deep Jungle’s Keyhole, the white mark is in the middle of the floor, in front of the Keyhole.", {"reference": "https://www.khwiki.com/Trinity"}],
+        ["search-deep-jungle-cavern-of-hearts", ["search"], "Open the white mark’s chest in the Cavern of Hearts", "The chest it brings holds an Orichalcum.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/world-revisit-part-3"}],
       ],
     },
     {
-      title: "Agrabah’s treasure",
+      title: "Agrabah",
       location: "Agrabah",
       rows: [
-        ["equip-ifrit-belt", ["equipment", "accessory"], "Find Ifrit Belt in Cave of Wonders: Entrance", "Return to the Cave entrance with Trinity Detect and activate its white mark.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["trinity-white-cave-entrance", ["trinity", "white"], "White Trinity in the Cave’s Entrance", "Go into the Cave of Wonders’ Entrance. Just inside, facing on toward the Hall, the white mark is on your left.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["equip-ifrit-belt", ["equipment", "accessory"], "Find the Ifrit Belt in the Cave’s Entrance", "The chest it brings holds the Ifrit Belt, an accessory.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
       ],
     },
     {
-      title: "Monstro’s treasure",
+      title: "Monstro",
       location: "Monstro",
       rows: [
-        ["search-monstro-chamber-6-again", ["search"], "Search Chamber 6", "Dark Matter: Return to Chamber 6 with Trinity Detect; use the mark across from Chamber 3.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["route-monstro-warp", ["route"], "Fly to Monstro by Warp Drive", "Fly to Monstro by Warp Drive, from the Warp-G Cid gave you in Traverse Town: in Final Mix, Monstro is always there when you warp. Inside, make your way through his chambers to Chamber 6, as on your first visit.", {"reference": "https://www.khwiki.com/Monstro"}],
+        ["trinity-white-chamber-6", ["trinity", "white"], "White Trinity on Chamber 6’s lower floor", "Chamber 6 rises like a flight of steps. Drop to its lower floor: the white mark is in the middle, in the low area behind the tallest step.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["search-monstro-chamber-6-again", ["search"], "Open the white mark’s chest in Chamber 6", "The chest it brings holds a Dark Matter.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/world-revisit-part-3"}],
       ],
     },
     {
-      title: "Atlantica’s treasure",
+      title: "Atlantica",
       location: "Atlantica",
       rows: [
-        ["search-atlantica-tritons-palace-again", ["search"], "Search Triton’s Palace", "Orichalcum: With the normal trio available, use the white mark inside the Palace’s great shell.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
+        ["trinity-white-tritons-palace", ["trinity", "white"], "White Trinity in Triton’s Palace", "In Triton’s Palace, swim into the giant purple shell in the middle: the white mark is on its floor.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["search-atlantica-tritons-palace-again", ["search"], "Open the white mark’s chest in Triton’s Palace", "The chest it brings holds an Orichalcum.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/world-revisit-part-3"}],
       ],
     },
     {
-      title: "Halloween Town’s treasure",
+      title: "Halloween Town",
       location: "Halloween Town",
       rows: [
-        ["puppies-moonlight-hill", ["puppy"], "Rescue three puppies in Moonlight Hill", "Return to the foot of Spiral Hill and activate the white mark.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/", "quantity": 3}],
+        ["trinity-white-moonlight-hill", ["trinity", "white"], "White Trinity on Moonlight Hill", "At the foot of Moonlight Hill, near the pumpkins, a white mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["puppies-moonlight-hill", ["puppy"], "Rescue three puppies on Moonlight Hill", "The chest it brings holds three puppies.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/", "quantity": 3}],
       ],
     },
     {
-      title: "Neverland’s treasure",
+      title: "Neverland",
       location: "Neverland",
       rows: [
-        ["puppies-pirate-ship", ["puppy"], "Rescue three puppies in Pirate Ship", "Return with Trinity Detect and use the mark beside the ship’s helm.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/", "quantity": 3}],
+        ["trinity-white-ship-wheel", ["trinity", "white"], "White Trinity at the ship’s wheel", "Out on the ship’s deck, the white mark is in front of the wheel.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["puppies-pirate-ship", ["puppy"], "Rescue three puppies at the wheel", "The chest it brings holds three puppies.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/", "quantity": 3}],
       ],
     },
     {
-      title: "Hollow Bastion’s treasure",
-      location: "Hollow Bastion",
-      rows: [
-        ["search-hollow-bastion-rising-falls-later", ["search"], "Search Rising Falls", "Thundaga-G: Return with Donald and Goofy and use the white mark by the central arch.", {"reference": "https://www.khguides.com/kh/collectibles/treasures/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Traverse Town",
+      title: "The Dalmatians’ house",
       location: "Traverse Town",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
       rows: [
-        ["trinity-white-secret-waterway", ["trinity", "white"], "White Trinity in the Secret Waterway", "Use the white floor mark opposite Traverse Town’s Secret Waterway mural.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
+        ["route-dalmatian-house", ["route"], "Bring the last puppies home", "Fly back to Traverse Town and speak to Pongo and Perdita in the Dalmatians’ house. The six puppies from Moonlight Hill and the ship are the route’s last: they bring the count to 99.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/"}],
+        ["route-puppy-reward-99", ["route"], "Take the 99-puppy gift", "For all 99 puppies, Pongo and Perdita give you the complete Gummi set.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/"}],
+        ["spell-aero-puppies", ["spell"], "Learn Aeroga from the 99-puppy gift", "The same gift raises Aero to Aeroga.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/re-hollow-bastion"}],
       ],
     },
     {
-      title: "Trinity marks — Wonderland",
-      location: "Wonderland",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-lotus-forest", ["trinity", "white"], "White Trinity in the Lotus Forest’s hidden alcove", "Enter Lotus Forest through the sideways Bizarre Room painting and activate the white mark in the enclosed alcove.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Olympus Coliseum",
-      location: "Olympus Coliseum",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-coliseum-courtyard", ["trinity", "white"], "White Trinity in the Coliseum courtyard", "Activate the white mark in the centre of the Coliseum courtyard for Violetta.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Deep Jungle",
-      location: "Deep Jungle",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-cavern-of-hearts", ["trinity", "white"], "White Trinity in the Cavern of Hearts", "Return to Deep Jungle’s Cavern of Hearts and use its central white mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Agrabah",
-      location: "Agrabah",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-cave-entrance", ["trinity", "white"], "White Trinity at the Cave of Wonders entrance", "At the Cave of Wonders entrance, face into the cave and inspect the ground on your left for the white mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Monstro",
-      location: "Monstro",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-chamber-6", ["trinity", "white"], "White Trinity in Chamber 6", "Drop to Chamber 6’s lower floor in Monstro and activate the central white mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Atlantica",
-      location: "Atlantica",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-tritons-palace", ["trinity", "white"], "White Trinity in Triton’s Palace", "In Triton’s Palace exterior, swim inside the large purple shell and activate the white mark with the trio.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Halloween Town",
-      location: "Halloween Town",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-moonlight-hill", ["trinity", "white"], "White Trinity on Moonlight Hill", "At Moonlight Hill, use the white mark beside the pumpkin patch in front of the curled hill.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Neverland",
-      location: "Neverland",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-ship-wheel", ["trinity", "white"], "White Trinity at the ship’s wheel", "On Neverland’s main ship, climb to the wheel and activate the white mark immediately in front of it.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Trinity marks — Hollow Bastion",
-      location: "Hollow Bastion",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/trinities/"]],
-      rows: [
-        ["trinity-white-rising-falls", ["trinity", "white"], "White Trinity at Rising Falls", "Halfway up Rising Falls, stand in the shallow pool near the arch and activate the white mark.", {"reference": "https://www.khguides.com/kh/collectibles/trinities/"}],
-      ],
-    },
-    {
-      title: "Magic grants",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/combat/magic/"]],
-      rows: [
-        ["spell-aero-puppies", ["spell"], "Gain a level of Aero from Pongo and Perdita", "Return all 99 puppies and collect Pongo and Perdita’s last reward. Each separate grant raises that magic family by one level, up to its third level.", {"reference": "https://www.khguides.com/kh/combat/magic/"}],
-      ],
-    },
-    {
-      title: "Pongo and Perdita’s gifts",
-      compact: true,
-      sources: [["Source for this collection", "https://www.khguides.com/kh/collectibles/puppies/"]],
-      rows: [
-        ["route-puppy-reward-72", ["route"], "Claim the 72-puppy reward", "After rescuing at least 72 puppies, visit Pongo and Perdita in Traverse Town’s Dalmatian House. Finish the gift conversation for Orichalcum. These thresholds count puppies, not treasure chests.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/"}],
-        ["route-puppy-reward-81", ["route"], "Claim the 81-puppy reward", "After rescuing at least 81 puppies, visit Pongo and Perdita in Traverse Town’s Dalmatian House. Finish the gift conversation for Ultima-G. These thresholds count puppies, not treasure chests.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/"}],
-        ["ability-tech-boost", ["ability"], "Learn Tech Boost from the 90-puppy gift", "After rescuing at least 90 puppies, visit Pongo and Perdita in Traverse Town’s Dalmatian House. Finish the gift conversation for Tech Boost. These thresholds count puppies, not treasure chests.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/"}],
-        ["route-puppy-reward-99", ["route"], "Claim the 99-puppy reward", "After rescuing at least 99 puppies, visit Pongo and Perdita in Traverse Town’s Dalmatian House. Finish the gift conversation for the complete Gummi collection. These thresholds count puppies, not treasure chests.", {"reference": "https://www.khguides.com/kh/collectibles/puppies/"}],
-      ],
-    },
-    {
-      title: "The first secret movie",
+      title: "Through the final door",
       location: "End of the World",
       rows: [
-        ["ending-another-side", ["ending"], "Watch the first secret movie", "On Final Mix difficulty, this movie needs every world’s story done and all 99 puppies home; on Proud, any clear shows it. Once the deep dive’s conditions are met, the deep dive plays in its place. On Proud, chapter 15’s ending came before the Cups, so this movie played then: tick it. On Final Mix, with the puppies home and Jiminy’s Journal not yet complete, load your last save before the final door, beat the final battles again and watch it after the credits and the epilogue. Beginner shows neither movie.", {"reference": "https://www.khguides.com/kh/side-quests/secret-ending/"}],
+        ["route-final-door", ["route"], "Go through the final door", "Fly back to End of the World and make your way to Final Rest. Save there, in the slot you used before or a new one: this save, with the white Trinities and the puppies in it, is the one the chapters after this start from. Re-equip your healing items: once you go through the door, the battles run on to the end.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/end-of-the-world"}],
+        ["boss-ansem-first", ["boss"], "Defeat Ansem", "Past the door, move on until a scene starts, then go to the figure waiting for you. Ansem fights with the Guardian, a dark figure at his side. Close in on Ansem and hit him with full air combos, and Guard to send his thrown blades back. Roll clear of the Guardian’s low swipe. When Ansem shouts “Submit!”, roll away from his grab: if it catches you, your Attack command turns into Freeze, so run well away from him before you choose Freeze, or hit back with Ars Arcanum or Ragnarok.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/end-of-the-world"}],
+        ["boss-darkside-final", ["boss"], "Defeat Darkside again", "Follow him into the fissure: Darkside rises once more, with the moves you know. When it plunges a fist into the ground, Shadows come up; a dark ball it bursts rains smaller ones; and it fires homing shots from its chest. Keep Aero up and attack its hands.", {"reference": "https://www.gamerguides.com/kingdom-hearts-hd-15-remix/guide/kingdom-hearts-final-mix/walkthrough/end-of-the-world"}],
+        ["boss-ansem-second", ["boss"], "Defeat Ansem again", "Then Ansem fights on. When he dashes round the arena wrapped in darkness, jump and glide until it ends, or Guard at the right moment to stop his charge. Run or roll from the rows of dark fissures he sends at you. When the Guardian dives underground, pools of darkness open under you and it bursts out of them: keep moving, in a wide circle around him. “Submit!” comes back too.", {"reference": "https://www.khguides.com/kh/end-of-the-world/"}],
+        ["boss-final-battle", ["boss"], "Win the final battle", "The last battle is fought in the air. First Ansem: strike him with a full combo between his attacks, then fly straight up or down out of his lasers, and keep Aero up. Then fly through the portals in turn. Inside each dark room, clear the Heartless and strike the glowing core in its middle; outside, destroy the artillery, the two big ones in the middle with Gravity. Hit the great face with a full air combo, moving after each, then fly into its mouth. In the last room, cast Gravity ahead of you without locking on to catch the Invisibles, break the room’s core, then lock on to the main core and keep hitting it. Last comes Ansem once more: when his blast pulls you in, fly toward him and dodge his tracking shots from side to side.", {"reference": "https://www.khguides.com/kh/end-of-the-world/"}],
+        ["ending-another-side", ["ending"], "Watch the first secret movie", "Once the last battle is won, the ending plays, and after the credits and the epilogue the first secret movie, if you’ve done what it needs. Unless you play on Proud, that is the story finished in every world, every Keyhole sealed and all 99 puppies home with Pongo and Perdita, all done by now; on Proud a clear is enough. Beginner shows neither secret movie. A full Jiminy’s Journal plays a longer movie in this one’s place, which is why it comes now.", {"reference": "https://www.khguides.com/kh/side-quests/secret-ending/"}],
+        ["route-reload", ["route"], "Load your Final Rest save", "Final Rest’s was the last save point, so load the save you made there just before the door: the chapters ahead start from it.", {"reference": "https://www.khguides.com/kh/side-quests/secret-ending/"}],
       ],
     },
   ],
