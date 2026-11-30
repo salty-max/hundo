@@ -122,8 +122,8 @@ export const questlines: Questlines = {
       "name": "The castle’s residents",
       "steps": [
         "route-belle",
-        "route-aerith-reports",
-        "route-princess-conversations"
+        "route-princess-conversations",
+        "route-aerith-reports"
       ]
     },
     {
@@ -136,10 +136,10 @@ export const questlines: Questlines = {
         "route-puppy-reward-42",
         "route-puppy-reward-51",
         "route-puppy-reward-60",
-        "route-dalmatian-house",
         "route-puppy-reward-72",
         "route-puppy-reward-81",
         "ability-tech-boost",
+        "route-dalmatian-house",
         "route-puppy-reward-99"
       ]
     }
