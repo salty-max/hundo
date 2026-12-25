@@ -110,12 +110,17 @@ How sessions work together (behaviour: no hook checks these):
 - **A new task asked in a session that has its own is opened as a child** (the `child`
   skill): tell the user its name and where to find it, write nothing for it here. A
   small follow-up of the same thread stays.
+- **The opener leads, and the user talks to it alone.** It briefs its children, answers
+  them, checks their work and reports it in its own words. It never sends the user to a
+  child's session: a test or a review only the user can do is asked in the opener, with
+  what to try and where, and the answer relayed to the child quoted.
 - **Every decision is taken in the opener, never in a child**
   (`[session] decisions = "opener"`). A child asks the user nothing: it sends each
   question (a push, a merge, any choice) to its opener with the options and its
-  recommendation, and stops. The opener asks the user through the question tool
-  (`AskUserQuestion`, or `wrap_up`'s ask), the recommended answer first and marked
-  "(Recommended)". Never a question buried in prose.
+  recommendation, and stops. The opener answers itself what the user's words, the docs
+  or a ruling in force already settle, and says which. Anything else it asks the user
+  through the question tool (`AskUserQuestion`, or `wrap_up`'s ask), the recommended
+  answer first and marked "(Recommended)". Never a question buried in prose.
 - **A go is the user's, asked in the opener.** A child never pushes and never asks
   for a go: its report says what is committed and what a push would send
   (repository, sha range, push only). The opener asks the user, then pushes on their
